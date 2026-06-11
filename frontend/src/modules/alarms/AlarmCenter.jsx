@@ -1,4 +1,4 @@
-import { Siren } from "lucide-react";
+import { MapPin, Siren } from "lucide-react";
 
 import { EmptyState } from "../../components/EmptyState";
 import { StatusBadge } from "../../components/StatusBadge";
@@ -27,7 +27,7 @@ export function AlarmCenter({ data }) {
                 </div>
               </div>
               <p>{alarm.description}</p>
-              <span>{alarm.device_name} · {alarm.alarm_type_display} · {formatDateTime(alarm.occurred_at)}</span>
+              <span>{alarm.device_name} · <MapPin size={12} className="inline-icon" /> {alarm.device_location} · {alarm.alarm_type_display} · {formatDateTime(alarm.occurred_at)}</span>
             </div>
           </article>
         ))}

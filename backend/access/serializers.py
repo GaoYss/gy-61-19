@@ -22,6 +22,7 @@ class VisitorPassSerializer(serializers.ModelSerializer):
 
 class AlarmEventSerializer(serializers.ModelSerializer):
     device_name = serializers.CharField(source="device.name", read_only=True)
+    device_location = serializers.CharField(source="device.location", read_only=True)
     alarm_type_display = serializers.CharField(source="get_alarm_type_display", read_only=True)
     level_display = serializers.CharField(source="get_level_display", read_only=True)
     status_display = serializers.CharField(source="get_status_display", read_only=True)
